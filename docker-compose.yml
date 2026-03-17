@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  fastapi:
+    build: .
+    container_name: gofastmcp_fastapi
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
